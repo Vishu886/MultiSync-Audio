@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# PyInstaller / build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Local reference materials
+reference file/
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
