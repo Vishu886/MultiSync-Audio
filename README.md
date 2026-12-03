@@ -1,6 +1,20 @@
-# MultiSync Audio
+<p align="center">
+  <img src="docs/images/logo.png" width="110" alt="MultiSync Audio Logo" />
+</p>
 
-**MultiSync Audio** is a native Windows 10/11 desktop application that lets you stream your system audio simultaneously to **multiple Bluetooth headphones, earbuds, or speakers**—with independent per-device **volume, mute, L/R balance, and millisecond sync delay compensation**.
+<h1 align="center">MultiSync Audio</h1>
+
+<p align="center">
+  <strong>Multi-device Bluetooth audio sharing for Windows 10/11</strong><br />
+  Stream system audio simultaneously to multiple Bluetooth headphones, earbuds, or speakers with independent volume, balance, and millisecond sync delay controls.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Vishu886/MultiSync-Audio/releases/latest"><strong>Download Latest Release (.exe / .zip)</strong></a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#how-to-use">How to Use</a> ·
+  <a href="#building-from-source--running-tests">Build from Source</a>
+</p>
 
 Built with native Windows CoreAudio / WASAPI loopback capture (`PyAudioWPatch` + `pycaw`) and a responsive PySide6 interface featuring both **Sage Ivory (Light)** and **Sage Obsidian (Dark)** themes.
 
